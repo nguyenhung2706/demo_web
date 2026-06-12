@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bếp Xanh Garden – Đặt Món</title>
+    <!-- FONTS GIỐNG TRANG CHỦ -->
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400;1,600&family=Josefin+Sans:wght@300;400;600&display=swap" rel="stylesheet">
+    <!-- CSS RIÊNG CHO BOOKING - KHÔNG DÙNG CSS TRANG CHỦ -->
+    <link rel="stylesheet" href="style7.css">
+</head>
+<body>
+
+    <!-- ===== NAV GIỐNG HỆT TRANG CHỦ ===== -->
+    <nav>
+        <div class="nav-logo">
+            <span class="vn">Nhà hàng chay</span>
+            <span class="main">Bếp Xanh</span>
+            <span class="sub">Garden</span>
+        </div>
+        <ul class="nav-links">
+            <li><a href="   THU.HTML#home">Trang chủ</a></li>
+            <li><a href="   THU.HTML#about">Giới thiệu</a></li>
+            <li><a href="   menu3.html#menu">Thực đơn</a></li>
+            <li><a href="   booking3.html#booking" class="active">Đặt món</a></li>
+            <li><a href="   lienhe6.html#contact">Liên hệ</a></li>
+            <li><a href="   dandnhap.html#login">Đăng nhập</a></li>
+        </ul>
+        <button class="nav-toggle" aria-label="Mở menu">☰</button>
+    </nav>
+
+    <!-- ===== HERO ORDER GIỐNG TRANG CHỦ ===== -->
+    <section class="hero-order" id="booking">
+        <div class="hero-container">
+            <div class="hero-left">
+                <div class="hero-eyebrow">
+                    <span>Hoàn Kiếm · Hà Nội</span>
+                </div>
+                <h1 class="hero-title">
+                    Đặt Món<br>
+                    <em>Chay Ngon Tuyệt Vời</em>
+                </h1>
+                <p class="hero-desc">
+                    Chọn món yêu thích từ thực đơn chay đặc sắc. Đặt hàng dễ dàng, nhận món nhanh chóng.
+                </p>
+                <div class="hero-actions">
+                    <a href="#food-grid" class="btn-primary">Chọn Món Ngay</a>
+                    <a href="#contact" class="btn-outline">Liên Hệ Tư Vấn →</a>
+                </div>
+            </div>
+            <div class="hero-right">
+                <div class="hero-image-bg" style="background-image: url('IMG1/rightside.jpg')">
+                    <div class="hero-circles">
+                        <div class="circle"></div>
+                        <div class="circle"></div>
+                        <div class="circle"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== FOOD GRID GIỐNG MENU TRANG CHỦ ===== -->
+    <section class="menu-section">
+        <div class="container">
+            <div class="section-header reveal">
+                <div class="section-eyebrow">
+                    <span>Thực đơn hôm nay</span>
+                </div>
+                <h2 class="section-title">Chọn món yêu thích</h2>
+            </div>
+            
+            <div class="food-grid" id="food-grid">
+                <!-- GIỮ NGUYÊN TẤT CẢ MÓN CŨ -->
+                <div class="food-card reveal">
+                    <div class="food-img">
+                        <img src="IMG1/mon1.png" alt="Nấm sò vua áp chảo">
+                    </div>
+                    <div class="food-info">
+                        <h3 class="food-title">Nấm sò vua áp chảo</h3>
+                        <p class="food-price">99.000 đ</p>
+                        <p class="food-status">Hết giờ nhận đơn</p>
+                    </div>
+                </div>
+
+                <div class="food-card reveal">
+                    <div class="food-img">
+                        <img src="IMG1/mon2.png" alt="Cuốn bánh đa cay">
+                    </div>
+                    <div class="food-info">
+                        <h3 class="food-title">Cuốn bánh đa cay</h3>
+                        <p class="food-price">89.000 đ</p>
+                        <p class="food-status">Hết giờ nhận đơn</p>
+                    </div>
+                </div>
+
+                <div class="food-card reveal">
+                    <div class="food-img">
+                        <img src="IMG1/mon3.png" alt="Canh nấm Bào ngư Đông trùng">
+                    </div>
+                    <div class="food-info">
+                        <h3 class="food-title">Canh nấm Bào ngư Đông trùng</h3>
+                        <p class="food-price">89.000 đ</p>
+                        <p class="food-status">Hết giờ nhận đơn</p>
+                    </div>
+                </div>
+
+                <div class="food-card reveal">
+                    <div class="food-img">
+                        <img src="IMG1/mon4.png" alt="Mì xào giòn sốt rau củ">
+                    </div>
+                    <div class="food-info">
+                        <h3 class="food-title">Mì xào giòn sốt rau củ</h3>
+                        <p class="food-price">95.000 đ</p>
+                        <p class="food-status">Hết giờ nhận đơn</p>
+                    </div>
+                </div>
+
+                <div class="food-card reveal">
+                    <div class="food-img">
+                        <img src="IMG1/mon5.png" alt="Mì udon xào rau củ">
+                    </div>
+                    <div class="food-info">
+                        <h3 class="food-title">Mì udon xào rau củ</h3>
+                        <p class="food-price">105.000 đ</p>
+                        <p class="food-status">Hết giờ nhận đơn</p>
+                    </div>
+                </div>
+
+                <div class="food-card reveal">
+                    <div class="food-img">
+                        <img src="IMG1/mon6.png" alt="Tempura nấm bào ngư">
+                    </div>
+                    <div class="food-info">
+                        <h3 class="food-title">Tempura nấm bào ngư</h3>
+                        <p class="food-price">105.000 đ</p>
+                        <p class="food-status">Hết giờ nhận đơn</p>
+                    </div>
+                </div>
+
+                <div class="food-card reveal">
+                    <div class="food-img">
+                        <img src="IMG1/mon7.png" alt="Tempura rau củ theo mùa">
+                    </div>
+                    <div class="food-info">
+                        <h3 class="food-title">Tempura rau củ theo mùa</h3>
+                        <p class="food-price">105.000 đ</p>
+                        <p class="food-status">Hết giờ nhận đơn</p>
+                    </div>
+                </div>
+
+                <div class="food-card reveal">
+                    <div class="food-img">
+                        <img src="IMG1/mon8.png" alt="Chay Garden Pani Puri">
+                    </div>
+                    <div class="food-info">
+                        <h3 class="food-title">Chay Garden Pani Puri</h3>
+                        <p class="food-price">95.000 đ</p>
+                        <p class="food-status">Hết giờ nhận đơn</p>
+                    </div>
+                </div>
+
+                <div class="food-card reveal">
+                    <div class="food-img">
+                        <img src="IMG1/mon9.png" alt="Nấm hầm pate chay với tiêu xanh">
+                    </div>
+                    <div class="food-info">
+                        <h3 class="food-title">Nấm hầm pate chay với tiêu xanh</h3>
+                        <p class="food-price">95.000 đ</p>
+                        <p class="food-status">Hết giờ nhận đơn</p>
+                    </div>
+                </div>
+
+                <div class="food-card reveal">
+                    <div class="food-img">
+                        <img src="IMG1/mon10.png" alt="Lẩu Riêu cua đồng">
+                    </div>
+                    <div class="food-info">
+                        <h3 class="food-title">Lẩu Riêu cua đồng</h3>
+                        <p class="food-price">285.000 đ</p>
+                        <p class="food-status">Hết giờ nhận đơn</p>
+                    </div>
+                </div>
+
+                <div class="food-card reveal">
+                    <div class="food-img">
+                        <img src="IMG1/mon11.png" alt="Chè mè đen">
+                    </div>
+                    <div class="food-info">
+                        <h3 class="food-title">Chè mè đen</h3>
+                        <p class="food-price">55.000 đ</p>
+                        <p class="food-status">Hết giờ nhận đơn</p>
+                    </div>
+                </div>
+
+                <div class="food-card reveal">
+                    <div class="food-img">
+                        <img src="IMG1/mon12.png" alt="Bánh chuối nướng">
+                    </div>
+                    <div class="food-info">
+                        <h3 class="food-title">Bánh chuối nướng</h3>
+                        <p class="food-price">55.000 đ</p>
+                        <p class="food-status">Hết giờ nhận đơn</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- PAGINATION GIỮ NGUYÊN -->
+            <div class="pagination reveal">
+                <a href="#" class="page-link active">1</a>
+                <a href="#" class="page-link">2</a>
+                <span class="page-dots">...</span>
+                <a href="#" class="page-link">9</a>
+                <a href="#" class="page-link"><i class="fas fa-chevron-right"></i></a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== FOOTER GIỐNG HỆT TRANG CHỦ ===== -->
+    <footer>
+        <div class="container">
+            <div class="footer-top">
+                <div class="footer-logo">
+                    <span class="main">Bếp Xanh Garden</span>
+                    <span class="sub">Nhà hàng chay thuần Việt</span>
+                    <p style="margin-top:16px; font-size:14px; color:rgba(255,255,255,0.5); font-weight:300; line-height:1.8;">
+                        Nơi ẩm thực chay trở thành<br>trải nghiệm thanh tịnh và trọn vẹn.
+                    </p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <span>© 2025 Bếp Xanh Garden. All rights reserved.</span>
+                <span>Hoàn Kiếm · Hà Nội</span>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ===== SCRIPT GIỐNG TRANG CHỦ ===== -->
+    <script>
+        // Smooth scroll + Mobile nav (giống trang chủ)
+        document.querySelectorAll('a[href^="#"]').forEach(a => {
+            a.addEventListener('click', e => {
+                e.preventDefault();
+                const target = document.querySelector(a.getAttribute('href'));
+                if (target) target.scrollIntoView({ behavior: 'smooth' });
+            });
+        });
+
+        const toggle = document.querySelector('.nav-toggle');
+        const navLinks = document.querySelector('.nav-links');
+        toggle?.addEventListener('click', () => {
+            navLinks.classList.toggle('active');
+            toggle.textContent = navLinks.classList.contains('active') ? '✕' : '☰';
+        });
+
+        // Reveal animation
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('active');
+                }
+            });
+        }, { threshold: 0.1 });
+
+        document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+    </script>
+
+</body>
+</html>

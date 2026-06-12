@@ -1,0 +1,330 @@
+/* RESET */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:'Montserrat',sans-serif;
+    background:#f6f3ee;
+    color:#2d2d2d;
+    line-height:1.7;
+}
+
+/* NAVBAR */
+nav{
+    position:fixed;
+    top:0;
+    width:100%;
+    z-index:1000;
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+    padding:18px 5%;
+
+    background:#ece8e1;
+
+    border-bottom:1px solid rgba(0,0,0,0.08);
+}
+
+.nav-logo{
+    display:flex;
+    flex-direction:column;
+    line-height:1;
+    font-family:'Cormorant Garamond',serif;
+}
+
+.vn{
+    font-size:11px;
+    letter-spacing:4px;
+    color:#777;
+}
+
+.main{
+    font-family:'Cormorant Garamond',serif;
+    font-size:52px;
+    font-weight:600;
+    color:#2d2d2d;
+}
+
+.sub{
+    font-family:'Cormorant Garamond',serif;
+    font-size:24px;
+    color:#999;
+    font-style:italic;
+}
+
+.nav-links{
+    display:flex;
+    list-style:none;
+}
+
+.nav-links li{
+    margin-left:40px;
+}
+
+.nav-links a{
+    text-decoration:none;
+    color:#444;
+
+    font-size:13px;
+
+    letter-spacing:4px;
+
+    text-transform:uppercase;
+
+    transition:0.3s;
+}
+
+.nav-links a:hover{
+    color:#0f4d3f;
+}
+
+.nav-toggle{
+    display:none;
+}
+
+/* HERO */
+.contact-hero{
+    margin-top:95px;
+
+    background:
+    linear-gradient(rgba(0,0,0,0.45),rgba(0,0,0,0.45)),
+    url('https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=1600');
+
+    background-size:cover;
+    background-position:center;
+
+    color:white;
+
+    text-align:center;
+
+    padding:160px 20px;
+}
+
+.contact-hero h1{
+    font-family:'Cormorant Garamond',serif;
+    font-size:80px;
+    font-weight:500;
+}
+
+.contact-hero p{
+    font-size:20px;
+    margin-top:15px;
+}
+
+/* CONTENT */
+.container{
+    width:90%;
+    max-width:1200px;
+    margin:auto;
+}
+
+.contact-content{
+    padding:80px 0;
+}
+
+/* INFO */
+.contact-info{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+    gap:30px;
+
+    margin-bottom:60px;
+}
+
+.info-item{
+    background:white;
+
+    border-radius:20px;
+
+    padding:35px;
+
+    display:flex;
+    align-items:center;
+
+    box-shadow:0 10px 30px rgba(0,0,0,0.08);
+}
+
+.info-icon{
+    width:70px;
+    height:70px;
+
+    border-radius:50%;
+
+    background:#0f4d3f;
+
+    color:white;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    font-size:28px;
+
+    margin-right:20px;
+}
+
+.info-item h3{
+    color:#0f4d3f;
+    margin-bottom:6px;
+}
+
+/* MAP */
+.map-container{
+    height:550px;
+
+    border-radius:20px;
+
+    overflow:hidden;
+
+    box-shadow:0 15px 40px rgba(0,0,0,0.15);
+}
+
+.map-button{
+    text-align:center;
+    margin-top:25px;
+}
+
+.map-button a{
+    display:inline-block;
+
+    padding:14px 35px;
+
+    background:#0f4d3f;
+
+    color:white;
+
+    border-radius:40px;
+
+    text-decoration:none;
+
+    transition:0.3s;
+}
+
+.map-button a:hover{
+    background:#1d5e4f;
+}
+
+/* FOOTER */
+.footer{
+    margin-top:100px;
+
+    background:
+    linear-gradient(
+        90deg,
+        #102e17,
+        #0b230f,
+        #102e17
+    );
+
+    color:white;
+
+    padding:90px 0 40px;
+}
+
+.footer-container{
+    width:90%;
+    max-width:1200px;
+
+    margin:auto;
+
+    display:flex;
+    flex-wrap:wrap;
+
+    gap:50px;
+}
+
+.footer-left,
+.footer-right,
+.chinhsach{
+    flex:1;
+    min-width:250px;
+}
+
+.footer h2{
+    font-family:'Cormorant Garamond',serif;
+
+    font-size:58px;
+
+    color:#d8c28b;
+
+    margin-bottom:20px;
+}
+
+.footer p{
+    color:rgba(255,255,255,0.72);
+
+    margin-bottom:12px;
+
+    font-size:15px;
+}
+
+/* CHÍNH SÁCH */
+.chinhsach a{
+    display:block;
+
+    color:white;
+
+    text-decoration:none;
+
+    margin-bottom:14px;
+
+    transition:0.3s;
+}
+
+.chinhsach a:hover{
+    color:#d8c28b;
+    padding-left:5px;
+}
+
+/* COPYRIGHT */
+.copyright{
+    width:100%;
+
+    text-align:center;
+
+    margin-top:40px;
+
+    padding-top:20px;
+
+    border-top:1px solid rgba(255,255,255,0.12);
+
+    color:rgba(255,255,255,0.6);
+}
+
+/* RESPONSIVE */
+@media(max-width:768px){
+
+    .nav-links{
+        display:none;
+    }
+
+    .nav-toggle{
+        display:block;
+
+        background:none;
+        border:none;
+
+        font-size:28px;
+    }
+
+    .contact-hero h1{
+        font-size:50px;
+    }
+
+    .map-container{
+        height:400px;
+    }
+
+    .footer{
+        text-align:center;
+    }
+}
